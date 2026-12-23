@@ -1,0 +1,160 @@
+you> remember my skills are Java, Python, React, AWS, PostgreSQL, Spring Boot, Docker
+[demo] plan: store preference 'skills' and verify
+Remembered: your skills are Java, Python, React, AWS, PostgreSQL, Spring Boot, Docker. Verified in memory.
+
+you> remember my target role is Backend Engineer
+[demo] plan: store preference 'target role' and verify
+Remembered: your target role is Backend Engineer. Verified in memory.
+
+you> remember my salary range is 80000 to 130000
+[demo] plan: store preference 'salary range' and verify
+Remembered: your salary range is 80000 to 130000. Verified in memory.
+
+you> remember my name is Aryan
+[demo] plan: store preference 'name' and verify
+Remembered: your name is Aryan. Verified in memory.
+
+you> add job: Backend Engineer at Acme in Remote salary 110000
+[demo] plan: store the job and verify it is tracked
+Tracked and verified: Backend Engineer at Acme [saved] | Remote | salary 110000. 1 job(s) in your pipeline.
+
+you> add job: Full Stack Developer at Beta in Austin salary 95000
+[demo] plan: store the job and verify it is tracked
+Tracked and verified: Full Stack Developer at Beta [saved] | Austin | salary 95000. 2 job(s) in your pipeline.
+
+you> add job: Backend Engineer at Acme in Remote salary 110000
+[demo] plan: check for a duplicate first
+Already tracked, so I did not duplicate it: Backend Engineer at Acme [saved] | Remote | salary 110000.
+
+you> attach jd to Acme: We need Java, Spring Boot, PostgreSQL, Docker, Kubernetes and Kafka experience building REST microservices on AWS.
+[demo] plan: store the description and score it
+Description attached to Acme and verified.
+Match for Backend Engineer at Acme: 56% (5 of 9 description skills are in your remembered skills).
+Matched: java, spring boot, postgresql, aws, docker
+Missing: kubernetes, rest, microservices, kafka
+Honest note: missing means not in your remembered skills. If you truly have one, add it to your skills; never claim a skill you do not have.
+
+you> match Acme
+[demo] plan: score description skills against memory
+Match for Backend Engineer at Acme: 56% (5 of 9 description skills are in your remembered skills).
+Matched: java, spring boot, postgresql, aws, docker
+Missing: kubernetes, rest, microservices, kafka
+Honest note: missing means not in your remembered skills. If you truly have one, add it to your skills; never claim a skill you do not have.
+
+you> tailor checklist for Acme
+[demo] plan: build the checklist from stored skills
+Tailoring checklist for Backend Engineer at Acme:
+Put these matched skills where a reader sees them first: java, spring boot, postgresql, aws, docker
+Mirror the description wording for those skills in your summary and bullets, with real metrics only. Never invent a number.
+Missing from your remembered skills: kubernetes, rest, microservices, kafka. Add one only if you truly have it; otherwise be ready to talk about learning it.
+Name the exact role and company in your summary.
+Check the tailored file name before you apply, and keep this version for this job only.
+
+you> prep interview for Acme
+[demo] plan: build prep from the stored description
+Interview prep for Backend Engineer at Acme:
+1. Tell me about yourself, aimed at this role.
+2. Why this company, in one honest sentence each for the product, the team and the work.
+3. A real project where you used java: the problem, your part, the result.
+4. A real project where you used spring boot: the problem, your part, the result.
+5. A real project where you used postgresql: the problem, your part, the result.
+6. A real project where you used aws: the problem, your part, the result.
+Prepare two questions of your own about the team, the roadmap and how success is measured.
+
+you> draft cover note for Acme
+[demo] plan: draft from stored job and skills
+Draft cover note for Backend Engineer at Acme (draft only, HirePilot never sends anything):
+
+Hello Acme team,
+
+I am applying for the Backend Engineer role. My strongest match for your description is java, spring boot, postgresql, aws, and I would bring [one real result with a real number] to your team.
+
+I would welcome a short call to talk about the role.
+
+Thank you for your time,
+Aryan
+
+Fill every bracket with something true before you use it.
+
+you> mark Acme as applied
+[demo] plan: update the status and verify
+Updated and verified: Backend Engineer at Acme [applied] | Remote | salary 110000 | match 56%. I will flag a follow up as due after 7 days with no change.
+
+you> mark Beta as interviewing
+[demo] plan: update the status and verify
+Updated and verified: Full Stack Developer at Beta [interviewing] | Austin | salary 95000.
+
+you> list jobs
+[demo] plan: read the pipeline
+Your pipeline (2 job(s)):
+Applied:
+  - Backend Engineer at Acme [applied] | Remote | salary 110000 | match 56%
+Interviewing:
+  - Full Stack Developer at Beta [interviewing] | Austin | salary 95000
+
+you> check salary 110000
+[demo] plan: compare with the remembered range
+110000 is inside your range (80000 to 130000).
+
+you> funnel stats
+[demo] plan: count the stored pipeline
+Funnel stats (2 job(s) tracked):
+  - saved: 0
+  - applied: 1
+  - interviewing: 1
+  - offer: 0
+  - rejected: 0
+Interview rate so far: 50% of jobs that left the saved stage.
+
+you> remind me tomorrow at 9am to follow up with Acme
+[demo] plan: store the reminder and verify
+Reminder #1 set: follow up with Acme, due 2026-12-24 09:00. Verified in your reminders.
+
+you> follow up: email the Beta recruiter about next steps
+[demo] plan: store the follow up and verify
+Follow up #1 tracked: email the Beta recruiter about next steps. It stays open until you close it.
+
+you> who should I follow up with
+[demo] plan: check application ages
+No application follow ups are due. I flag applied or interviewing jobs after 7 days with no status change.
+
+you> briefing
+[demo] plan: build the daily briefing from stored state
+Daily job hunt briefing
+Pipeline: 0 saved, 1 applied, 1 interviewing, 0 offer, 0 rejected.
+No application follow ups are due right now.
+Reminders:
+  - follow up with Acme (due 2026-12-24 09:00)
+Open follow ups:
+  - email the Beta recruiter about next steps
+Target role: Backend Engineer.
+
+you> delete all jobs
+[demo] plan: gate job deletion behind approval
+Approval #1 created and waiting in your inbox. Risk: high. If approved, every tracked job and its description is deleted. This cannot be undone. Nothing has happened yet. Say approve 1, reject 1, or snooze approval 1.
+
+you> approvals
+[demo] plan: read the approval inbox
+Approval inbox:
+  #1 [high risk] Delete all 2 tracked job(s). If approved, every tracked job and its description is deleted. This cannot be undone.
+
+you> reject 1
+[demo] plan: reject and verify nothing ran
+Approval #1 rejected. Nothing was changed.
+
+you> what do you remember
+[demo] plan: read stored preferences
+What I remember:
+  - name: Aryan
+  - salary range: 80000 to 130000
+  - skills: Java, Python, React, AWS, PostgreSQL, Spring Boot, Docker
+  - target role: Backend Engineer
+
+you> what is the best company in the world
+[demo] plan: no working Gemini key, stay in offline demo mode
+Offline demo mode: no working Gemini key is available, so I will not invent an answer to that. Every local job hunt tool still works. Try help, list jobs, briefing, or who should I follow up with. Set GEMINI_API_KEY for live answers.
+
+you> who should I follow up with (8 days later)
+Follow up due:
+  - Backend Engineer at Acme (applied 8 day(s) ago, a polite follow up is reasonable)
+  - Full Stack Developer at Beta (interviewing 8 day(s) ago, a polite follow up is reasonable)
