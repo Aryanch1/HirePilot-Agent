@@ -1,0 +1,23 @@
+Title: I Built HirePilot, a Job Hunt Assistant That Scores Every Role Against My Real Skills
+
+Subtitle: One new agent every day. Today the agent watches my pipeline so no application goes quiet and no score is invented.
+
+I apply to many roles. The hard part is not applying. The hard part is remembering where every application stands, which description truly fits my skills, and which recruiter thread went quiet a week ago.
+
+So today I built HirePilot. It is a Jarvis like job hunt assistant that runs on plain words. I tell it my skills once. I add a job with one line. I paste the job description and it scores the match against my remembered skills only.
+
+The score is honest by design. If the description asks for Java, Spring Boot, PostgreSQL, Docker, Kubernetes and Kafka, and my memory holds Java, Spring Boot, PostgreSQL and Docker, HirePilot says the exact fraction and names the missing skills. It never rounds me up. It never claims a skill I do not have. When no description is attached, it refuses to invent a score at all.
+
+From that same description it builds my tailoring checklist. Matched skills go where a reader sees them first. The wording mirrors the description. Metrics stay real, always. Then it builds interview prep from the description skills, one real project story per skill, and drafts a cover note with brackets I fill with true facts. The draft is never sent by the agent. Sending stays with me.
+
+The pipeline is the heart. Saved, applied, interviewing, offer, rejected. One command moves a job. Seven quiet days after applying, HirePilot flags the follow up as due. The morning briefing shows the whole funnel, my interview rate, open reminders and waiting approvals in one view.
+
+Destructive actions ask first. Delete all jobs goes to an approval inbox with a risk label and a plain consequence line. Nothing happens until I approve. Stale requests expire after 48 hours.
+
+HirePilot runs on desktop as a Windows exe, on Android as an installable app, and on the web. Gemini governs general questions when my key is present in the environment. With no working key it says plainly that it is in offline demo mode, and every local tool still works.
+
+One honest learning from today: the most useful number in a job hunt is not a big match score. It is the small honest one that tells me exactly which two skills to close before I apply. A tool that flatters me wastes my week. A tool that tells me the truth saves it.
+
+HirePilot is open source under the MIT license. The code, the Windows exe and the Android app live here: https://github.com/Aryanch1/HirePilot-Agent
+
+Follow me for one new agent every day, and tell me in the comments which part of your job hunt you would hand to an assistant first. Your suggestions shape what I build next.
